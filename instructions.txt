@@ -1,0 +1,17 @@
+Nottation :
+Lors de cette épreuve E6 vous aller réaliser diférentes épreuves numéroté de
+0 à 20. La réussite de chacune d'entre elle sont concidérer comme équivalente
+à 1 point.
+
+Objectif :
+L'objectif de cette épreuve est de vous évalué sur vos compétences Linux. Ainsi
+vous pouvez utiliser les commandes de votre choix afin de réaliser cette
+épreuve. Ont vous indiquera systématiquement quelques commandes qui pourrons
+vous être utile.
+
+Comment se déroule une épreuve ? :
+Lors de chaque épreuve vous aller avoir les consignes et ainsi chercher un mot
+de pass dans le system. Ils comportent tous 15 caractères et peuvent resembler
+à : AJgHj8ha52JAjh4
+
+Sur ceux bonne chance !

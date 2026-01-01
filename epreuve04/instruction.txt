@@ -1,0 +1,6 @@
+Le virus est de retour et plus vivace que jamais.
+Il semblerai qu'il ai muter et grandis se cachant parmis les fichiers.
+Prenez soin de shecker les fichiers sans vous faire hack sinon..
+J'en est bien peur mais nous n'arriverons pas au bout. 
+
+Vous pouvez vous aider des commandes suivantes : ls, cd, cat, echo, alias

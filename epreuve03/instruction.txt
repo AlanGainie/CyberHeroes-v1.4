@@ -1,0 +1,11 @@
+Bien joué, vous avez détruit le virus. Dumoin sa carcace. Protéger vos donner avec le program
+.securite.sh.x
+Mais nous pouvons mieux faire.
+Faite en sorte de le cacher sous un alias afin d'optenir le mot de pass.
+Vous pouvez executer le program sheck_program pour vérrifier votre résultat.
+
+Pour l'executer : ./sheck_program.sh.x
+
+Warning : La commande bash sheck_program.sh.x ne fonctionera pas dans cette exercice
+
+Vous pouvez vous aider des commandes suivantes : ls, cd, cat, echo, alias, unalias

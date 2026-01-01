@@ -1,0 +1,1 @@
+La solution est d'utiliser la commande : ls -a pour voir le fichier cacher .fichier.secret

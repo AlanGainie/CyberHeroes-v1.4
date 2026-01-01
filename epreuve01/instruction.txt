@@ -1,0 +1,4 @@
+Lors de cette épreuve vous aller devoir trouver le mots de pass dans un fichier
+cacher.
+
+Vous pouvez vous aider des commandes suivantes : ls, cd, cat, echo

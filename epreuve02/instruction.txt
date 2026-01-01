@@ -1,0 +1,8 @@
+Lors de cette épreuve vous aller devoir trouver le virus et l'éliminer. Vous
+pouvez executer le program sheck_program pour vérrifier votre résultat.
+
+Pour l'executer : ./sheck_program.sh.x
+
+Warning : La commande bash sheck_program.sh.x ne fonctionera pas dans cette exercice
+
+Vous pouvez vous aider des commandes suivantes : ls, cd, cat, echo, rm
